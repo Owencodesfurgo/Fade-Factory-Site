@@ -1,31 +1,25 @@
 # Fade Factory website
 
-One-page site for Fade Factory, a barbershop in Richmond, VA. Plain HTML, CSS and JavaScript, so there is nothing to install or build.
+One-page site for Fade Factory, a barbershop in Richmond, VA. Plain HTML, CSS and JavaScript. Animations use GSAP, ScrollTrigger and Lenis, loaded from a CDN.
 
 | File | What it is |
 |---|---|
-| `index.html` | All the words: services, prices, hours, address, reviews |
-| `styles.css` | Layout, fonts and sizes |
-| `script.js` | Scroll animations, section colors, mobile menu, open/closed badge |
-| `DESIGN.md` | The design rules (colors, fonts, spacing) |
-| `favicon.svg`, `og-image.png` | Tab icon and link preview image |
-| `robots.txt`, `sitemap.xml` | Help Google find the site |
+| `index.html` | Page content |
+| `styles.css` | Layout, colors, fonts |
+| `main.js` | Preloader, hero animation, smooth scroll, clock and open status |
+| `media/` | Hero video (desktop and phone) and poster frames |
+| `DESIGN.md` | Design rules |
+| `classic/` | The earlier brown and caramel version, kept for comparison |
 
-## Preview
-Double-click `index.html` to open it in a browser.
+## Status
+Built: preloader and hero. Next: services, barbers, gallery, reviews, hours, location, footer, sticky mobile Book button.
 
-## Replace the sample content before going live
-Search `index.html` for `CHANGE:` to find each spot.
-- Address `1700 W Broad St` (also in the map and the Google link)
-- Phone `(804) 555-0123` and `+18045550123`
-- Booking link `https://booksy.com/`
-- The four reviews are samples. Use real ones from Google.
-- The numbers 4.9, 300+ reviews, 6 barbers and 2019
-- Prices and hours. If hours change, also update `HOURS` in `script.js` and `openingHoursSpecification` near the top of `index.html`.
-- Domain `fadefactoryrva.com` in `index.html`, `robots.txt` and `sitemap.xml`
-- Instagram and Facebook links in the footer
+## Placeholders to replace before going live
+Search `index.html` for `CHANGE:`.
+- Booking link `https://example.com/book`
+- Address `1700 W Broad St`, phone `(804) 555-0123`
+- Domain `fadefactoryrva.com`
+- Hours: `HOURS` in `main.js` and `openingHoursSpecification` in `index.html`
 
-Section colors are in `THEMES` at the top of `script.js`.
-
-## Put it online for free
-Go to https://app.netlify.com/drop and drag this folder onto the page. Then add your domain in Netlify's settings, add the site to Google Search Console, and set up a Google Business Profile with the same name, address and phone.
+## Media credits
+Hero video from Mixkit (free license, no credit required): clips 43232 and 40128, trimmed and compressed.

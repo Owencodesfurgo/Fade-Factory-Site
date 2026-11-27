@@ -3,345 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-
-  <title>Fade Factory | Barbershop in Richmond, VA | Fades, Haircuts and Beard Trims</title>
-  <meta name="description" content="Fade Factory is a barbershop on West Broad Street in Richmond, VA. Skin fades, haircuts, beard trims and straight razor shaves. Book online or walk in.">
+  <title>Fade Factory | Barbershop in Richmond, VA | Fades, Tapers and Shaves</title>
+  <meta name="description" content="Fade Factory is a barbershop on West Broad Street in Richmond, VA. Skin fades, tapers, beard work and straight razor shaves. Book a chair online.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#17110d">
-  <meta name="geo.region" content="US-VA">
-  <meta name="geo.placename" content="Richmond">
-  <meta name="geo.position" content="37.5536;-77.4605">
-  <meta name="ICBM" content="37.5536, -77.4605">
-  <!-- CHANGE: replace with your real domain once you have one -->
+  <meta name="theme-color" content="#0B0B0B">
+  <!-- CHANGE: your real domain -->
   <link rel="canonical" href="https://www.fadefactoryrva.com/">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Fade Factory">
   <meta property="og:title" content="Fade Factory | Barbershop in Richmond, VA">
-  <meta property="og:description" content="Fades, haircuts, beard trims and straight razor shaves on West Broad Street. Book online.">
+  <meta property="og:description" content="Fades, tapers, beard work and straight razor shaves on West Broad Street.">
   <meta property="og:url" content="https://www.fadefactoryrva.com/">
   <meta property="og:image" content="https://www.fadefactoryrva.com/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Fade Factory | Barbershop in Richmond, VA">
-  <meta name="twitter:description" content="Fades, haircuts, beard trims and straight razor shaves on West Broad Street.">
-  <meta name="twitter:image" content="https://www.fadefactoryrva.com/og-image.png">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="media/hero-poster.jpg" media="(min-width: 701px)">
+  <link rel="preload" as="image" href="media/hero-mobile-poster.jpg" media="(max-width: 700px)">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (sessionStorage.getItem("ff-seen")) document.documentElement.classList.add("seen"); } catch (e) {}
+  </script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BarberShop",
     "name": "Fade Factory",
-    "image": "https://www.fadefactoryrva.com/og-image.png",
     "url": "https://www.fadefactoryrva.com/",
+    "image": "https://www.fadefactoryrva.com/og-image.png",
     "telephone": "+1-804-555-0123",
     "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1700 W Broad St",
-      "addressLocality": "Richmond",
-      "addressRegion": "VA",
-      "postalCode": "23220",
-      "addressCountry": "US"
-    },
+    "address": { "@type": "PostalAddress", "streetAddress": "1700 W Broad St", "addressLocality": "Richmond", "addressRegion": "VA", "postalCode": "23220", "addressCountry": "US" },
     "geo": { "@type": "GeoCoordinates", "latitude": 37.5536, "longitude": -77.4605 },
-    "areaServed": ["Richmond", "The Fan", "Scott's Addition", "Museum District", "VCU", "Church Hill"],
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "16:00" }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Barber services",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Haircut" }, "price": "30", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Skin fade" }, "price": "35", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Haircut and beard" }, "price": "50", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Beard trim" }, "price": "25", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hot towel shave" }, "price": "40", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kids cut" }, "price": "25", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lineup" }, "price": "15", "priceCurrency": "USD" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "The works" }, "price": "75", "priceCurrency": "USD" }
-      ]
-    },
-    "sameAs": ["https://www.instagram.com/", "https://www.facebook.com/"]
+    ]
   }
   </script>
 </head>
 
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="grain" aria-hidden="true"></div>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <div class="nav__inner container">
-      <a href="#top" class="wordmark-sm" aria-label="Fade Factory, back to top">Fade <em>Factory</em></a>
-      <nav class="nav__links" aria-label="Main">
-        <a href="#services">Services</a>
-        <a href="#visit">Your visit</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#hours">Hours</a>
-        <a href="#location">Location</a>
-      </nav>
-      <a href="#book" class="btn btn--primary btn--sm nav__cta">Book</a>
-      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span>
-      </button>
+  <!-- PRELOADER -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__top mono">
+      <span>Fade Factory</span>
+      <span>Richmond, VA</span>
     </div>
+    <p class="loader__word"><span class="clip"><span>Fade</span></span> <span class="clip"><span>Factory</span></span></p>
+    <div class="loader__bottom">
+      <span class="mono">Est. 2019</span>
+      <span class="loader__count"><span class="n">000</span></span>
+    </div>
+    <span class="loader__bar"></span>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="Fade Factory, back to top">Fade Factory</a>
+    <nav class="nav__links mono" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <!-- CHANGE: your real booking link -->
+    <a href="https://example.com/book" class="btn btn--line btn--sm">Book a chair</a>
   </header>
 
-  <div class="menu" id="menu" hidden>
-    <nav aria-label="Mobile">
-      <a href="#services">Services</a>
-      <a href="#visit">Your visit</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#hours">Hours</a>
-      <a href="#location">Location</a>
-      <a href="#book" class="menu__book">Book an appointment</a>
-    </nav>
-    <p class="menu__foot">1700 W Broad St, Richmond<br><a href="tel:+18045550123">(804) 555-0123</a></p>
-  </div>
-
   <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg" aria-hidden="true">
+          <source src="media/hero-mobile.mp4" type="video/mp4" media="(max-width: 700px)">
+          <source src="media/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero__shade"></div>
+      </div>
 
-    <!-- HERO + INTRO (one pinned scene) -->
-    <section class="hero" id="top" data-theme="espresso" aria-labelledby="hero-title">
-      <div class="hero__stage">
-        <div class="hero__light" aria-hidden="true"></div>
+      <div class="hero__labels mono">
+        <span class="hero__coords">37.5536° N<br>77.4605° W</span>
+        <span class="hero__clock" aria-label="Local time in Richmond"><span class="clock">RVA</span></span>
+        <button class="hero__film" type="button" aria-pressed="false">
+          <span class="hero__film-icon" aria-hidden="true"></span><span class="hero__film-text">Pause film</span>
+        </button>
+      </div>
 
-        <div class="hero__main">
-          <p class="hero__kicker">Richmond, Virginia &middot; Since 2019</p>
-          <h1 class="hero__title" id="hero-title">
-            <span class="wordmark"><span class="wordmark__a">Fade</span><span class="wordmark__b"><em>Factory</em></span></span>
-            <span class="sr-only">, barbershop in Richmond, VA</span>
-          </h1>
-          <p class="hero__sub">Haircuts, skin fades, beard trims and straight razor shaves on West Broad Street.</p>
-          <div class="hero__actions">
-            <a href="#book" class="btn btn--primary">Book an appointment</a>
-            <a href="#services" class="btn btn--quiet">See prices</a>
+      <div class="hero__content">
+        <div class="hero__row">
+          <p class="hero__tag serif"><span class="line"><span>A barbershop on West Broad Street.</span></span> <span class="line"><span>Fades, tapers, beard work and</span></span> <span class="line"><span>straight razor shaves since 2019.</span></span></p>
+
+          <div class="hero__cta">
+            <a href="https://example.com/book" class="btn btn--orange btn--lg magnetic"><span>Book a chair</span></a>
+            <p class="mono hero__status"><span class="dot"></span><span class="status">Tue to Sun</span></p>
           </div>
         </div>
 
-        <div class="hero__statement">
-          <p class="statement" data-words>Fade Factory is a neighborhood barbershop on West Broad Street. We keep to our appointment times, we don't rush the work, and most of our clients have been sitting in the same chair for years.</p>
-          <ul class="facts" aria-label="About the shop">
-            <li><strong>4.9</strong><span>rating on Google</span></li>
-            <li><strong>6</strong><span>barbers</span></li>
-            <li><strong>2019</strong><span>opened on Broad St</span></li>
-          </ul>
-        </div>
-
-        <div class="hero__cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+        <h1 class="hero__title" id="hero-title" aria-label="Fade Factory, barbershop in Richmond, VA">
+          <span class="hero__word" aria-hidden="true">Fade</span>
+          <span class="hero__word" aria-hidden="true">Factory<b>.</b></span>
+        </h1>
       </div>
+
+      <a href="#services" class="hero__scroll mono" aria-label="Scroll to services"><i></i>Scroll</a>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section services" id="services" data-theme="espresso" aria-labelledby="services-title">
-      <div class="container">
-        <div class="head">
-          <h2 class="h2 reveal" id="services-title">Services <em>and</em> prices</h2>
-          <p class="lead reveal">Every haircut comes with a consultation, a hot towel and a straight razor neck shave. The price you see is the price you pay.</p>
-        </div>
-
-        <ul class="menu-list">
-          <li class="item reveal">
-            <div class="item__row"><h3>Haircut</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$30</span></div>
-            <p>Clipper or scissor cut, shaped to how you wear your hair. <span class="item__time">40 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Skin fade</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$35</span></div>
-            <p>Any height, blended clean, finished with a razor lineup. <span class="item__time">45 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Haircut and beard</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$50</span></div>
-            <p>A full haircut plus beard shaping and a razor edge. Our most booked service. <span class="item__time">60 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Beard trim</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$25</span></div>
-            <p>Shape, line and condition, with a straight razor on the cheeks and neck. <span class="item__time">25 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Hot towel shave</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$40</span></div>
-            <p>A traditional straight razor shave with hot towels, pre-shave oil and balm. <span class="item__time">40 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Kids cut</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$25</span></div>
-            <p>Ages 12 and under. We take our time with first haircuts. <span class="item__time">30 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>Lineup</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$15</span></div>
-            <p>Hairline, temples and neck cleaned up between cuts. <span class="item__time">15 min</span></p>
-          </li>
-          <li class="item reveal">
-            <div class="item__row"><h3>The works</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$75</span></div>
-            <p>Haircut, beard, hot towel shave and a scalp massage. <span class="item__time">90 min</span></p>
-          </li>
-        </ul>
-      </div>
+    <!-- Next step: services, barbers, gallery, reviews, hours, location, footer -->
+    <section class="next" id="services" aria-label="More sections coming">
+      <p class="mono">02 / Services</p>
+      <p class="serif">The services section is the next step.</p>
     </section>
-
-    <!-- YOUR VISIT (sideways scroll) -->
-    <section class="visit" id="visit" data-theme="walnut" aria-labelledby="visit-title">
-      <div class="visit__stage">
-        <div class="container visit__head">
-          <h2 class="h2" id="visit-title">What to expect</h2>
-          <div class="visit__bar" aria-hidden="true"><span></span></div>
-        </div>
-        <ol class="visit__track">
-          <li class="step">
-            <span class="step__num">1</span>
-            <h3>Book a time</h3>
-            <p>Pick a barber and a time online, or call us. On most days there are openings the same afternoon.</p>
-          </li>
-          <li class="step">
-            <span class="step__num">2</span>
-            <h3>Talk it over</h3>
-            <p>Bring a photo or just describe what you want. Your barber will be honest about what works with your hair.</p>
-          </li>
-          <li class="step">
-            <span class="step__num">3</span>
-            <h3>The cut</h3>
-            <p>Clippers, scissors and a straight razor. A good fade takes patience, so we book enough time for one.</p>
-          </li>
-          <li class="step">
-            <span class="step__num">4</span>
-            <h3>The finish</h3>
-            <p>A hot towel, product if you want it, and a look in the mirror before you get up from the chair.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- REVIEWS (stacking cards) -->
-    <!-- CHANGE: these are sample reviews. Replace them with real ones from your Google page. -->
-    <section class="section reviews" id="reviews" data-theme="cream" aria-labelledby="reviews-title">
-      <div class="container reviews__grid">
-        <div class="reviews__intro">
-          <h2 class="h2 reveal" id="reviews-title">What clients say</h2>
-          <p class="lead reveal">Rated 4.9 from more than 300 reviews on Google.</p>
-          <a class="link reveal" href="https://www.google.com/maps/search/?api=1&query=Fade+Factory+Richmond+VA" target="_blank" rel="noopener">Read them on Google</a>
-        </div>
-
-        <div class="stack">
-          <figure class="card">
-            <div class="stars" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
-            <blockquote>I've seen the same barber here for two years and my fade looks the same every time. That's all I want from a barbershop.</blockquote>
-            <figcaption>Jamal T. <span>The Fan</span></figcaption>
-          </figure>
-          <figure class="card">
-            <div class="stars" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
-            <blockquote>Booked online at lunch and was in the chair at 5:30 on the dot. Try the hot towel shave at least once.</blockquote>
-            <figcaption>Devin R. <span>Scott's Addition</span></figcaption>
-          </figure>
-          <figure class="card">
-            <div class="stars" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
-            <blockquote>They were patient with my son on his first real haircut and never rushed him. We come back every three weeks now.</blockquote>
-            <figcaption>Tasha W. <span>Church Hill</span></figcaption>
-          </figure>
-          <figure class="card">
-            <div class="stars" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
-            <blockquote>Clean shop, good music, and nobody tries to sell you products you don't need. Got the works the morning of my wedding and it was the right call.</blockquote>
-            <figcaption>Jordan P. <span>Manchester</span></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOURS + LOCATION -->
-    <section class="section info" data-theme="espresso" aria-label="Hours and location">
-      <div class="container info__grid">
-        <div id="hours">
-          <h2 class="h2 reveal">Hours</h2>
-          <p class="status reveal" aria-live="polite"><span class="status__dot"></span><span class="status__text">Open Tuesday to Sunday</span></p>
-          <ul class="hours reveal">
-            <li data-day="1"><span>Monday</span><span>Closed</span></li>
-            <li data-day="2"><span>Tuesday</span><span>9 AM to 7 PM</span></li>
-            <li data-day="3"><span>Wednesday</span><span>9 AM to 7 PM</span></li>
-            <li data-day="4"><span>Thursday</span><span>9 AM to 7 PM</span></li>
-            <li data-day="5"><span>Friday</span><span>9 AM to 7 PM</span></li>
-            <li data-day="6"><span>Saturday</span><span>8 AM to 5 PM</span></li>
-            <li data-day="0"><span>Sunday</span><span>11 AM to 4 PM</span></li>
-          </ul>
-          <p class="note reveal">Walk-ins are welcome when a chair is free. Appointments are seen first.</p>
-        </div>
-
-        <div id="location">
-          <h2 class="h2 reveal">Location</h2>
-          <div class="map reveal">
-            <!-- CHANGE: put your exact address in this link -->
-            <iframe title="Map of Fade Factory, 1700 W Broad St, Richmond, VA"
-              src="https://www.google.com/maps?q=1700+W+Broad+St,+Richmond,+VA+23220&output=embed"
-              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          </div>
-          <address class="where reveal">
-            <div><span class="label">Address</span><a href="https://www.google.com/maps/search/?api=1&query=1700+W+Broad+St+Richmond+VA+23220" target="_blank" rel="noopener">1700 W Broad St<br>Richmond, VA 23220</a></div>
-            <div><span class="label">Phone</span><a href="tel:+18045550123">(804) 555-0123</a></div>
-            <div><span class="label">Parking</span><span>Street parking on Broad and a small lot behind the building.</span></div>
-          </address>
-        </div>
-      </div>
-    </section>
-
-    <!-- BOOK -->
-    <section class="book" id="book" data-theme="caramel" aria-labelledby="book-title">
-      <div class="container book__inner">
-        <h2 class="book__title reveal" id="book-title">Book your <em>next cut</em></h2>
-        <p class="book__sub reveal">Online booking takes about a minute. Same-day times are often available.</p>
-        <div class="book__actions reveal">
-          <!-- CHANGE: put your Booksy / Square / Fresha booking link here -->
-          <a href="https://booksy.com/" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Book online</a>
-          <a href="tel:+18045550123" class="btn btn--quiet btn--lg">Call (804) 555-0123</a>
-        </div>
-      </div>
-    </section>
+    <span id="barbers"></span><span id="gallery"></span><span id="visit"></span>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div>
-        <a href="#top" class="wordmark-sm">Fade <em>Factory</em></a>
-        <p class="footer__line">Barbershop in Richmond, Virginia.</p>
-      </div>
-      <div>
-        <span class="label">Visit</span>
-        <p>1700 W Broad St<br>Richmond, VA 23220</p>
-      </div>
-      <div>
-        <span class="label">Contact</span>
-        <p><a href="tel:+18045550123">(804) 555-0123</a><br><a href="mailto:hello@fadefactoryrva.com">hello@fadefactoryrva.com</a></p>
-      </div>
-      <div>
-        <span class="label">Follow</span>
-        <!-- CHANGE: your real social links -->
-        <p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
-      </div>
-    </div>
-    <div class="container footer__base">
-      <p>&copy; <span id="year">2026</span> Fade Factory</p>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
-
-  <div class="dock">
-    <a href="tel:+18045550123" class="dock__call" aria-label="Call Fade Factory">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-    </a>
-    <a href="#book" class="btn btn--primary dock__book">Book an appointment</a>
-  </div>
-
-  <script src="script.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
