@@ -5,6 +5,7 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const root = document.documentElement;
+  root.classList.add("js"); // in case the inline script was blocked
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const lerp = (a, b, t) => a + (b - a) * t;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -131,7 +132,7 @@
   const nav = $(".nav");
   const dock = $(".dock");
   function paintChrome() {
-    const y = window.scrollY;
+    const y = -hero.getBoundingClientRect().top; // works whatever element is scrolling
     nav.classList.toggle("is-scrolled", y > 20);
     dock.classList.toggle("is-visible", y > window.innerHeight * 0.9 && $("#book").getBoundingClientRect().top > window.innerHeight * 0.92);
   }
@@ -146,7 +147,17 @@
     if (!reduce) { paintHero(); paintVisit(); paintCards(); }
   }
   function requestUpdate() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  // Listen for scrolling on any element (capture), not only the window,
+  // so it works when the page is embedded in a preview frame.
+  document.addEventListener("scroll", requestUpdate, { passive: true, capture: true });
   window.addEventListener("scroll", requestUpdate, { passive: true });
+  // Safety net: if no scroll events arrive at all, notice movement by position.
+  let lastTop = null;
+  (function watch() {
+    const t = hero.getBoundingClientRect().top;
+    if (t !== lastTop) { lastTop = t; requestUpdate(); }
+    requestAnimationFrame(watch);
+  })();
   window.addEventListener("resize", () => { sizeVisit(); requestUpdate(); });
 
   if (reduce) {
