@@ -14,7 +14,7 @@
   <meta property="og:title" content="Fade Factory | Barbershop in Richmond, VA">
   <meta property="og:description" content="Fades, tapers, beard work and straight razor shaves on West Broad Street.">
   <meta property="og:url" content="https://www.fadefactoryrva.com/">
-  <meta property="og:image" content="https://www.fadefactoryrva.com/og-image.png">
+  <meta property="og:image" content="https://www.fadefactoryrva.com/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -35,7 +35,7 @@
     "@type": "BarberShop",
     "name": "Fade Factory",
     "url": "https://www.fadefactoryrva.com/",
-    "image": "https://www.fadefactoryrva.com/og-image.png",
+    "image": "https://www.fadefactoryrva.com/og-image.jpg",
     "telephone": "+1-804-555-0123",
     "priceRange": "$$",
     "address": { "@type": "PostalAddress", "streetAddress": "1700 W Broad St", "addressLocality": "Richmond", "addressRegion": "VA", "postalCode": "23220", "addressCountry": "US" },
@@ -83,12 +83,29 @@
     <nav class="nav__links mono" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#barbers">Barbers</a>
-      <a href="#gallery">Gallery</a>
+      <a href="#gallery">Work</a>
+      <a href="#reviews">Reviews</a>
       <a href="#visit">Visit</a>
     </nav>
-    <!-- CHANGE: your real booking link -->
-    <a href="https://example.com/book" class="btn btn--line btn--sm">Book a chair</a>
+    <!-- CHANGE: your real booking link (it appears several times on this page) -->
+    <a href="https://example.com/book" class="btn btn--line btn--sm nav__book">Book a chair</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </header>
+
+  <!-- MOBILE MENU -->
+  <div class="menu-panel" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#services"><span class="mono">01</span>Services</a>
+      <a href="#barbers"><span class="mono">02</span>Barbers</a>
+      <a href="#gallery"><span class="mono">03</span>Work</a>
+      <a href="#reviews"><span class="mono">04</span>Reviews</a>
+      <a href="#visit"><span class="mono">05</span>Visit</a>
+    </nav>
+    <div class="menu-panel__foot">
+      <a href="https://example.com/book" class="btn btn--orange btn--lg">Book a chair</a>
+      <p class="mono">1700 W Broad St, Richmond<br><a href="tel:+18045550123">(804) 555-0123</a></p>
+    </div>
+  </div>
 
   <main id="main">
     <!-- HERO -->
@@ -183,13 +200,167 @@
       </div>
     </section>
 
-    <!-- Next step: barbers, gallery, reviews, hours, location, footer -->
-    <section class="next" id="barbers" aria-label="More sections coming">
-      <p class="mono">02 / Barbers</p>
-      <p class="serif">The barbers section is the next step.</p>
+    <!-- BARBERS -->
+    <!-- CHANGE: these are sample profiles. Swap in your real barbers' names, details and photos (media/img/barber-1.webp etc). -->
+    <section class="section barbers" id="barbers" aria-labelledby="barbers-title">
+      <header class="head">
+        <p class="mono head__label">02 / Barbers</p>
+        <h2 class="head__title" id="barbers-title"><span class="mask"><span>The barbers<b>.</b></span></span></h2>
+        <p class="head__lead serif">Six chairs, six barbers, and most of them have cut the same heads for years. Ask for someone by name.</p>
+      </header>
+
+      <ul class="barbers__list" role="list">
+        <li class="barber">
+          <div class="frame"><img src="media/img/barber-1.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Barber in a leather apron shaping a client's fade"></div>
+          <p class="mono barber__tag">Sample profile</p>
+          <h3>Marcus Hill</h3>
+          <p class="barber__meta mono">Fades and tapers <span>9 years</span></p>
+          <a class="barber__book mono" href="https://example.com/book">Book with Marcus</a>
+        </li>
+        <li class="barber">
+          <div class="frame"><img src="media/img/barber-2.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Barber in a white shirt and black apron working with clippers"></div>
+          <p class="mono barber__tag">Sample profile</p>
+          <h3>Andre Coleman</h3>
+          <p class="barber__meta mono">Beards and shaves <span>12 years</span></p>
+          <a class="barber__book mono" href="https://example.com/book">Book with Andre</a>
+        </li>
+        <li class="barber">
+          <div class="frame"><img src="media/img/barber-3.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Over the shoulder view of a barber cutting a client's hair with scissors"></div>
+          <p class="mono barber__tag">Sample profile</p>
+          <h3>Luis Ortega</h3>
+          <p class="barber__meta mono">Scissor cuts and kids <span>6 years</span></p>
+          <a class="barber__book mono" href="https://example.com/book">Book with Luis</a>
+        </li>
+      </ul>
     </section>
-    <span id="gallery"></span><span id="visit"></span>
+
+    <!-- GALLERY -->
+    <!-- CHANGE: these are free stock photos (Pexels and Mixkit). Replace with photos of your own cuts. -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <header class="head head--row">
+        <div>
+          <p class="mono head__label">03 / Work</p>
+          <h2 class="head__title" id="gallery-title"><span class="mask"><span>The work<b>.</b></span></span></h2>
+        </div>
+        <a class="link mono" href="https://www.instagram.com/" target="_blank" rel="noopener">More on Instagram</a>
+      </header>
+
+      <div class="gallery__grid">
+        <figure class="tile t1"><div class="frame"><img src="media/img/g-fade.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Clippers fading the back of a client's head"></div></figure>
+        <figure class="tile t2"><div class="frame"><img src="media/img/g-razor.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Straight razor lining up a full beard"></div></figure>
+        <figure class="tile t3"><div class="frame"><img src="media/img/g-scissors.webp" width="900" height="900" loading="lazy" decoding="async" alt="Tattooed hands holding scissors and comb over a short cut"></div></figure>
+        <figure class="tile t4"><div class="frame"><img src="media/img/g-chairs.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Row of leather barber chairs under warm lights"></div></figure>
+        <figure class="tile t5"><div class="frame"><img src="media/img/g-beard.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Client with a fresh cut and shaped beard in low light"></div></figure>
+        <figure class="tile t6"><div class="frame"><img src="media/img/g-shave.webp" width="1100" height="825" loading="lazy" decoding="async" alt="Hot lather on a client's cheek before a straight razor shave"></div></figure>
+        <figure class="tile t7"><div class="frame"><img src="media/img/g-clipper.webp" width="900" height="900" loading="lazy" decoding="async" alt="Clipper working along the side of a client's head"></div></figure>
+        <figure class="tile t8"><div class="frame"><img src="media/img/g-tools.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Clippers, brush and combs laid out on a station mat"></div></figure>
+      </div>
+      <p class="gallery__hint mono" aria-hidden="true">Swipe</p>
+    </section>
+
+    <!-- REVIEWS -->
+    <!-- CHANGE: placeholder reviews. Replace with real reviews copied from your Google Business Profile. -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <header class="head">
+        <p class="mono head__label">04 / Reviews</p>
+        <h2 class="head__title" id="reviews-title"><span class="mask"><span>Word on Broad St<b>.</b></span></span></h2>
+        <p class="head__lead serif">Placeholder reviews for now. Real ones from Google go here before launch.</p>
+      </header>
+
+      <div class="reviews__grid">
+        <figure class="review review--big">
+          <div class="review__top"><span class="stars" role="img" aria-label="5 out of 5"><i></i><i></i><i></i><i></i><i></i></span><span class="mono review__flag">Placeholder</span></div>
+          <blockquote class="serif">Same barber for three years and the fade comes out the same every time. That consistency is the whole reason I drive across town.</blockquote>
+          <figcaption class="mono">Client name <span>Google review</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__top"><span class="stars" role="img" aria-label="5 out of 5"><i></i><i></i><i></i><i></i><i></i></span><span class="mono review__flag">Placeholder</span></div>
+          <blockquote class="serif">Booked at lunch, sat down at 5:30 on the dot. The hot towel shave is worth it.</blockquote>
+          <figcaption class="mono">Client name <span>Google review</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__top"><span class="stars" role="img" aria-label="5 out of 5"><i></i><i></i><i></i><i></i><i></i></span><span class="mono review__flag">Placeholder</span></div>
+          <blockquote class="serif">Patient with my son on his first real haircut. We come back every three weeks now.</blockquote>
+          <figcaption class="mono">Client name <span>Google review</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- HOURS + LOCATION -->
+    <section class="section visit" id="visit" aria-label="Hours and location">
+      <div class="visit__hours">
+        <header class="head">
+          <p class="mono head__label">05 / Hours</p>
+          <h2 class="head__title"><span class="mask"><span>Hours<b>.</b></span></span></h2>
+          <p class="mono visit__status"><span class="dot"></span><span class="status">Tue to Sun</span></p>
+        </header>
+
+        <!-- Split-flap board. CHANGE: if your hours change, edit HOURS in main.js and the list below. -->
+        <div class="board" aria-hidden="true"></div>
+        <ul class="sr-only">
+          <li>Monday: closed</li>
+          <li>Tuesday to Friday: 9 AM to 7 PM</li>
+          <li>Saturday: 8 AM to 5 PM</li>
+          <li>Sunday: 11 AM to 4 PM</li>
+        </ul>
+        <p class="serif visit__note">Walk-ins welcome when a chair is free. Appointments go first.</p>
+      </div>
+
+      <div class="visit__where">
+        <header class="head">
+          <p class="mono head__label">06 / Location</p>
+          <h2 class="head__title"><span class="mask"><span>Find us<b>.</b></span></span></h2>
+        </header>
+        <div class="map">
+          <!-- CHANGE: put your exact address in this link -->
+          <iframe title="Map of Fade Factory at 1700 W Broad St, Richmond, VA" src="https://www.google.com/maps?q=1700+W+Broad+St,+Richmond,+VA+23220&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <address class="where">
+          <div><span class="mono">Address</span><p>1700 W Broad St<br>Richmond, VA 23220</p></div>
+          <div><span class="mono">Phone</span><p><a href="tel:+18045550123">(804) 555-0123</a></p></div>
+          <div><span class="mono">Parking</span><p>Street parking on Broad and a lot behind the shop.</p></div>
+        </address>
+        <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&destination=1700+W+Broad+St+Richmond+VA+23220" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="book__flood" aria-hidden="true"></div>
+      <div class="book__inner">
+        <p class="mono">07 / Book</p>
+        <h2 class="book__title" id="book-title"><span class="mask"><span>Book a</span></span> <span class="mask"><span>chair<b>.</b></span></span></h2>
+        <p class="book__sub serif">Online booking takes about a minute. Same-day times open up most afternoons.</p>
+        <div class="book__actions">
+          <a href="https://example.com/book" class="btn btn--ink btn--lg magnetic"><span>Book online</span></a>
+          <a href="tel:+18045550123" class="btn btn--ink-line btn--lg">Call (804) 555-0123</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__cols">
+      <div><span class="mono">Visit</span><p>1700 W Broad St<br>Richmond, VA 23220</p></div>
+      <div><span class="mono">Contact</span><p><a href="tel:+18045550123">(804) 555-0123</a><br><a href="mailto:hello@fadefactoryrva.com">hello@fadefactoryrva.com</a></p></div>
+      <div><span class="mono">Hours</span><p>Tue to Fri 9 to 7<br>Sat 8 to 5, Sun 11 to 4</p></div>
+      <!-- CHANGE: your real social links -->
+      <div><span class="mono">Follow</span><p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></p></div>
+    </div>
+    <p class="footer__mark fit" aria-hidden="true"><span class="fit__word">Fade</span><span class="fit__word">Factory<b>.</b></span></p>
+    <div class="footer__base mono">
+      <span>&copy; <span class="year">2026</span> Fade Factory</span>
+      <span>37.5536° N, 77.4605° W</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BOOK BAR -->
+  <div class="dock" aria-label="Quick booking">
+    <a href="tel:+18045550123" class="dock__call" aria-label="Call Fade Factory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+    <a href="https://example.com/book" class="btn btn--orange dock__book">Book now</a>
+  </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>

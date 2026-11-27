@@ -36,6 +36,15 @@ GSAP + ScrollTrigger + Lenis. Entrances `expo.out` 1 to 1.2s, letters stagger .0
 Extras: magnetic Book button (desktop), split-flap board for hours.
 Reduced motion: no preloader, final states shown instantly, video paused on its poster.
 
+### Phones and tablets ("lite" mode, max-width 900px or no hover)
+Same look, lighter motion, so scrolling stays smooth:
+- Grain is static (animated only on desktop).
+- Color floods use a transform wipe instead of clip-path. Preloader slides up instead of clip-wiping.
+- Rows, barbers, photos and reviews fade up in batches (opacity and transform only). No clip reveals, no image parallax, no blur.
+- No video parallax, no Lenis (native touch scrolling), marquee width cached.
+- Barbers and gallery become native swipe rows with scroll snap.
+- The video color grade is baked into the file, not a CSS filter.
+
 ## Media
 Mixkit free license. Hero: clip 43232 (desktop, 1920px, 2.7 MB), clip 40128 (phones, 720px vertical). Both trimmed, muted, faded in and out for a clean loop, with poster frames.
 
