@@ -19,11 +19,11 @@ Search `index.html` for `CHANGE:`.
 - Address `1700 W Broad St`, phone `(804) 555-0123`, email
 - Barber names, details and photos (`media/img/barber-1.webp` to `barber-3.webp`), marked "Sample profile"
 - Reviews: three placeholders, marked "Placeholder". Paste real Google reviews.
-- Gallery photos (`media/img/g-*.webp`) are stock. Swap in photos of your own cuts at similar sizes.
+- Gallery photos (`media/img/g-*.webp`) are stock. Swap in four photos of your own cuts, cropped tall (4:5).
 - Hours: `HOURS` in `main.js`, the hidden list under the board, the footer, and `openingHoursSpecification` in `index.html`
 - Domain `fadefactoryrva.com`, and Instagram and TikTok links
 
 ## Media credits
 All free to use, no credit required.
-- Video (Mixkit): hero clips 43232 and 40128. Stills from Mixkit clips 43236, 43222 and 361.
-- Photos (Pexels): 2040189, 7697226, 1453005, 4625632, 1319461, 1805600, 7697393, 1570806.
+- Video (Mixkit): hero clips 43232 and 40128. Still from Mixkit clip 43222.
+- Photos (Pexels): 2040189, 7697226, 1453005, 4625632, 1319461, 7697393.
