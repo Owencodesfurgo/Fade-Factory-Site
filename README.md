@@ -12,7 +12,7 @@ One-page site for Fade Factory, a barbershop in Richmond, VA. Plain HTML, CSS an
 | `classic/` | The earlier brown and caramel version, kept for comparison |
 
 ## Status
-Built: preloader and hero. Next: services, barbers, gallery, reviews, hours, location, footer, sticky mobile Book button.
+Built: preloader, hero, marquee strip, services and prices. Next: barbers, gallery, reviews, hours, location, footer, sticky mobile Book button.
 
 ## Placeholders to replace before going live
 Search `index.html` for `CHANGE:`.

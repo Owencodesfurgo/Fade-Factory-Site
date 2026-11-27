@@ -234,6 +234,51 @@
     onEnterBack: () => { if (!userPaused) setFilm(true); }
   });
 
+  /* ---------- Marquee: drifts left, speeds up and follows scroll direction ---------- */
+  const marquee = $(".marquee");
+  const track = $(".marquee__track");
+  [...track.children].forEach(n => track.append(n.cloneNode(true)));
+  let mx = 0, boost = 0, dir = 1, marqueeOn = true;
+  new IntersectionObserver(([e]) => { marqueeOn = e.isIntersecting; }).observe(marquee);
+  ScrollTrigger.create({
+    onUpdate: self => {
+      dir = self.direction;
+      boost = Math.min(Math.abs(self.getVelocity()) / 220, 14);
+    }
+  });
+  gsap.ticker.add((time, delta) => {
+    if (!marqueeOn) return;
+    const half = track.scrollWidth / 2;
+    mx -= dir * (0.6 + boost) * (delta / 16.67);
+    boost *= 0.92;
+    if (mx <= -half) mx += half;
+    if (mx > 0) mx -= half;
+    track.style.transform = `translate3d(${mx}px,0,0)`;
+  });
+
+  /* ---------- Services: orange floods in, then the list is set ---------- */
+  gsap.to(".services__flood", {
+    clipPath: "circle(150% at 50% 0%)", ease: "none",
+    scrollTrigger: { trigger: ".services", start: "top 90%", end: "top 10%", scrub: 0.6 }
+  });
+  gsap.timeline({
+    scrollTrigger: { trigger: ".services__head", start: "top 75%", once: true },
+    defaults: { ease: "expo.out" }
+  })
+    .from(".services__label", { opacity: 0, x: -16, duration: 0.8 }, 0)
+    .from(".services__title .mask > span", { yPercent: 110, duration: 1.2, stagger: 0.1 }, 0.05)
+    .from(".services__lead", { opacity: 0, y: 24, filter: "blur(4px)", duration: 1.1 }, 0.35)
+    .from(".services__book", { opacity: 0, scale: 0.95, duration: 0.9 }, 0.5);
+
+  $$(".menu__row").forEach(row => {
+    gsap.timeline({
+      scrollTrigger: { trigger: row, start: "top 88%", once: true },
+      defaults: { ease: "expo.out" }
+    })
+      .from(row, { clipPath: "inset(0% 0% 100% 0%)", y: 24, duration: 1 }, 0)
+      .from($(".menu__price", row), { xPercent: 30, opacity: 0, duration: 1 }, 0.1);
+  });
+
   /* ---------- Magnetic Book button (desktop only) ---------- */
   if (finePointer) {
     $$(".magnetic").forEach(btn => {
