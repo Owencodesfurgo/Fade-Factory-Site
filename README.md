@@ -16,12 +16,12 @@ Sections: preloader, hero, scrolling strip, services and prices, barbers, galler
 ## Replace before going live
 Search `index.html` for `CHANGE:`.
 - Booking link `https://example.com/book` (appears several times)
-- Address `1700 W Broad St`, phone `(804) 555-0123`, email
+- Address `1700 W Broad St` and phone `(804) 555-0123`
 - Barber names, details and photos (`media/img/barber-1.webp` to `barber-3.webp`), marked "Sample profile"
 - Reviews: three placeholders, marked "Placeholder". Paste real Google reviews.
 - Gallery photos (`media/img/g-*.webp`) are stock. Swap in four photos of your own cuts, cropped tall (4:5).
-- Hours: `HOURS` in `main.js`, the hidden list under the board, the footer, and `openingHoursSpecification` in `index.html`
-- Domain `fadefactoryrva.com`, and Instagram and TikTok links
+- Hours: `HOURS` in `main.js`, the hidden list under the board, and `openingHoursSpecification` in `index.html`
+- Domain `fadefactoryrva.com` and the Instagram link
 
 ## Media credits
 All free to use, no credit required.
